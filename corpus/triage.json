@@ -34,16 +34,6 @@
     "recorded": "2026-11-28",
     "recordedAgainst": "inchi-tests v0.3.45 (the transcription re-record: the molfiles are the SMILES-true drawings, the identities the oracle bytes on them)"
   },
-  "identity/multi-potassium-permanganate": {
-    "debt": "fixed-charge oxyanion normalization (chemomer#151): the oracle keeps an explicit [O-] fixed and protonates it under the default hydrogen-add mode; the engine delocalizes the acid hydrogen over the oxygens",
-    "recorded": "2026-11-28",
-    "recordedAgainst": "inchi-tests v0.3.45 (the transcription re-record: the molfiles are the SMILES-true drawings, the identities the oracle bytes on them)"
-  },
-  "identity/multi-sodium-citrate": {
-    "debt": "fixed-charge oxyanion normalization (chemomer#151): the oracle keeps an explicit [O-] fixed and protonates it under the default hydrogen-add mode; the engine delocalizes the acid hydrogen over the oxygens",
-    "recorded": "2026-11-28",
-    "recordedAgainst": "inchi-tests v0.3.45 (the transcription re-record: the molfiles are the SMILES-true drawings, the identities the oracle bytes on them)"
-  },
   "identity/multi-sodium-dodecyl-sulfate": {
     "debt": "fixed-charge oxyanion normalization (chemomer#151): the oracle keeps an explicit [O-] fixed and protonates it under the default hydrogen-add mode; the engine delocalizes the acid hydrogen over the oxygens",
     "recorded": "2026-11-28",
