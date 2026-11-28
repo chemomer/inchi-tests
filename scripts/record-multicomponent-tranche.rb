@@ -49,7 +49,10 @@ SEEDS = {
   'tetrabutylammonium-bromide' => ['[Br-].CCCC[N+](CCCC)(CCCC)CCCC', 'salt-organic'],
   'sodium-dodecyl-sulfate' => ['[Na+].CCCCCCCCCCCCOS(=O)(=O)[O-]', 'salt-organic'],
   'ammonium-sulfate' => ['[NH4+].[NH4+].[O-]S(=O)(=O)[O-]', 'salt-stoichiometric'],
-  'sodium-citrate' => ['[Na+].[Na+].[Na+].[O-]C(=O)CC([C@@H](O)(C(=O)[O-])C(=O)[O-])C(=O)[O-]', 'salt-organic'],
+  # Citrate carries no stereocenter (the two CH2COO arms are
+  # identical); the earlier seed's [C@@H] sat on a four-bond carbon
+  # and drew a five-valent one, whose H the two legs disagree on.
+  'sodium-citrate' => ['[Na+].[Na+].[Na+].[O-]C(=O)CC(C(O)(C(=O)[O-])C(=O)[O-])C(=O)[O-]', 'salt-organic'],
   'magnesium-sulfate-heptahydrate' => ['[Mg+2].[O-]S(=O)(=O)[O-].O.O.O.O.O.O.O', 'hydrate'],
   'copper-sulfate-pentahydrate' => ['[Cu+2].[O-]S(=O)(=O)[O-].O.O.O.O.O', 'hydrate'],
   'sodium-carbonate-decahydrate' => ['[Na+].[Na+].[O-]C(=O)[O-].O.O.O.O.O.O.O.O.O.O', 'hydrate'],
