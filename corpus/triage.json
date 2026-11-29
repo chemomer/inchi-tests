@@ -9,16 +9,6 @@
     "recorded": "2026-11-29",
     "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
   },
-  "identity/breadth5-289": {
-    "debt": "the degenerate-coordinate E/Z reading: the engine derives an extra /b layer from the breadth rows' all-zero coordinates where the oracle records none \u2014 the drawn geometry cannot carry E/Z and the oracle declines it",
-    "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
-  "identity/breadth5-290": {
-    "debt": "the degenerate-coordinate E/Z reading: the engine derives an extra /b layer from the breadth rows' all-zero coordinates where the oracle records none \u2014 the drawn geometry cannot carry E/Z and the oracle declines it",
-    "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
   "identity/breadth5-625": {
     "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
     "recorded": "2026-11-29",
