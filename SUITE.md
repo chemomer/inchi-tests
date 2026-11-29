@@ -66,8 +66,9 @@ M1 formula layer → M2 `/c` connection layer → M3 `/h`, `/q`, `/p` →
 M4 stereo → M5 InChIKey → bindings. The corpus grows with each
 milestone: 1559 fixtures through the stereo/E/Z tranches (v0.2.5),
 3559 with the breadth2 scaling tranche (v0.3.0), 5559 with the
-breadth3 tranche (v0.3.1) — the ≥100k target
-continues in further batches of the same harness.
+breadth3 tranche (v0.3.1), 109,520 with the breadth4–8 SDF-batch
+tranches (v0.3.52) — the ≥100k breadth target closed; the family
+gates fan out over the cores (rayon in the consuming engines' CI).
 
 ## Recording
 
@@ -81,6 +82,13 @@ bundle exec ruby ../inchi-tests/scripts/record-identity-oracle.rb > ../inchi-tes
 
 New coverage classes ride a corpus review, never a silent edit —
 fixtures are never weakened to make an engine pass.
+
+`scripts/import-pubchem-breadth-sdf.rb` records breadth tranches at
+six-figure scale: PubChem CID windows → gem SMILES ingest → molfile →
+one segmented Sdf run of the oracle, recording only the gem→oracle→
+PubChem triple agreements (disagreements land in the tranche's triage
+log — stereo-convention gaps surface there, see the gem's wedge
+issue).
 
 `scripts/record-stereo-tranche.rb` records the tetrahedral tranche
 (gem-written wedges); `scripts/record-ez-tranche.rb` the E/Z tranche
