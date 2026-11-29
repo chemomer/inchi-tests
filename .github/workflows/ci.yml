@@ -17,16 +17,21 @@ jobs:
         run: |
           ruby -rjson -e '
             require "json"
-            cases = JSON.parse(File.read("corpus/fixtures/identity.json"))
-            abort "empty corpus" if cases.empty?
-            ids = cases.map { |c| c.fetch("id") }
-            abort "duplicate ids" if ids.uniq.length != ids.length
-            cases.each do |c|
-              %w[molfile inchi inchikey].each do |k|
-                abort "#{c["id"]}: missing #{k}" unless c[k].is_a?(String) && !c[k].empty?
+            total = 0
+            Dir["corpus/fixtures/identity*.json"].sort.each do |path|
+              cases = JSON.parse(File.read(path))
+              abort "#{path}: empty" if cases.empty?
+              ids = cases.map { |c| c.fetch("id") }
+              abort "#{path}: duplicate ids" if ids.uniq.length != ids.length
+              cases.each do |c|
+                %w[molfile inchi inchikey].each do |k|
+                  abort "#{c["id"]}: missing #{k}" unless c[k].is_a?(String) && !c[k].empty?
+                end
+                abort "#{c["id"]}: bad inchi prefix" unless c["inchi"].start_with?("InChI=1S/")
+                abort "#{c["id"]}: bad inchikey" unless c["inchikey"] =~ /\A[A-Z]{14}-[A-Z]{10}-[A-Z]\z/
               end
-              abort "#{c["id"]}: bad inchi prefix" unless c["inchi"].start_with?("InChI=1S/")
-              abort "#{c["id"]}: bad inchikey" unless c["inchikey"] =~ /\A[A-Z]{14}-[A-Z]{10}-[A-Z]\z/
+              total += cases.length
             end
-            puts "OK: #{cases.length} identity fixtures"
+            abort "corpus shrank below the six-figure breadth floor" if total < 100_000
+            puts "OK: #{total} identity fixtures"
           '
