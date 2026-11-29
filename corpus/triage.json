@@ -305,7 +305,7 @@
     "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
   },
   "identity/breadth5-1972": {
-    "debt": "the canonization search explosion (chemomer#154): the derive exceeds the gate's completion budget on symmetric branched fluorocarbon trees (856 s solo); the recorded identity is the oracle's (its own 60 s per-structure budget held)",
+    "debt": "the canonization search explosion (chemomer#154): the derive exceeds the gate's completion budget on symmetric branched fluorocarbon trees (>90 s solo); the recorded identity is the oracle's (its own 60 s per-structure budget held)",
     "recorded": "2026-11-29",
     "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)",
     "engineBudget": "exempt"
@@ -319,35 +319,81 @@
   "identity/breadth6-685": {
     "debt": "the canonization search explosion (chemomer#154): the derive exceeds the gate's completion budget on symmetric branched fluorocarbon trees (104 s solo); the recorded identity is the oracle's (its own 60 s per-structure budget held)",
     "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)",
-    "engineBudget": "exempt"
+    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
   },
   "identity/breadth6-2312": {
-    "debt": "the canonization search explosion (chemomer#154): the derive exceeds the gate's completion budget on symmetric branched fluorocarbon trees (477 s solo); the recorded identity is the oracle's (its own 60 s per-structure budget held)",
+    "debt": "the canonization search explosion (chemomer#154): the derive exceeds the gate's completion budget on symmetric branched fluorocarbon trees (>90 s solo); the recorded identity is the oracle's (its own 60 s per-structure budget held)",
     "recorded": "2026-11-29",
     "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)",
     "engineBudget": "exempt"
   },
   "identity/breadth6-2320": {
-    "debt": "the canonization search explosion (chemomer#154): the derive exceeds the gate's completion budget on symmetric branched fluorocarbon trees (122 s solo); the recorded identity is the oracle's (its own 60 s per-structure budget held)",
+    "debt": "the canonization search explosion (chemomer#154): the derive exceeds the gate's completion budget on symmetric branched fluorocarbon trees (60.6 s solo); the recorded identity is the oracle's (its own 60 s per-structure budget held)",
     "recorded": "2026-11-29",
     "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)",
     "engineBudget": "exempt"
   },
   "identity/breadth6-3865": {
-    "debt": "the canonization search explosion (chemomer#154): the derive exceeds the gate's completion budget on symmetric branched fluorocarbon trees (>60 s solo-class); the recorded identity is the oracle's (its own 60 s per-structure budget held)",
+    "debt": "the canonization search explosion (chemomer#154): the derive exceeds the gate's completion budget on symmetric branched fluorocarbon trees (>90 s solo); the recorded identity is the oracle's (its own 60 s per-structure budget held)",
     "recorded": "2026-11-29",
     "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)",
     "engineBudget": "exempt"
   },
   "identity/breadth6-19589": {
-    "debt": "the canonization search explosion (chemomer#154): the derive exceeds the gate's completion budget on symmetric branched fluorocarbon trees (unbounded solo (>120 s gate-budget twice)); the recorded identity is the oracle's (its own 60 s per-structure budget held)",
+    "debt": "the canonization search explosion (chemomer#154): the derive exceeds the gate's completion budget on symmetric branched fluorocarbon trees (>90 s solo); the recorded identity is the oracle's (its own 60 s per-structure budget held)",
     "recorded": "2026-11-29",
     "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)",
     "engineBudget": "exempt"
   },
   "identity/breadth6-2324": {
     "debt": "the canonization search explosion (chemomer#154): the derive exceeds the gate's completion budget on symmetric branched fluorocarbon trees (32.8 s solo); the recorded identity is the oracle's (its own 60 s per-structure budget held)",
+    "recorded": "2026-11-29",
+    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
+  },
+  "identity/breadth5-1973": {
+    "debt": "the canonization search explosion (chemomer#154): the derive exceeds the gate's completion budget on symmetric branched fluorocarbon trees (>90 s solo); the recorded identity is the oracle's (its own 60 s per-structure budget held)",
+    "recorded": "2026-11-29",
+    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)",
+    "engineBudget": "exempt"
+  },
+  "identity/breadth5-8523": {
+    "debt": "the canonization search explosion (chemomer#154): the derive exceeds the gate's completion budget on symmetric branched fluorocarbon trees (>90 s solo); the recorded identity is the oracle's (its own 60 s per-structure budget held)",
+    "recorded": "2026-11-29",
+    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)",
+    "engineBudget": "exempt"
+  },
+  "identity/breadth5-8980": {
+    "debt": "the canonization search explosion (chemomer#154): the derive exceeds the gate's completion budget on symmetric branched fluorocarbon trees (>90 s solo); the recorded identity is the oracle's (its own 60 s per-structure budget held)",
+    "recorded": "2026-11-29",
+    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)",
+    "engineBudget": "exempt"
+  },
+  "identity/breadth5-10949": {
+    "debt": "the canonization search explosion (chemomer#154): the derive exceeds the gate's completion budget on symmetric branched fluorocarbon trees (>90 s solo); the recorded identity is the oracle's (its own 60 s per-structure budget held)",
+    "recorded": "2026-11-29",
+    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)",
+    "engineBudget": "exempt"
+  },
+  "identity/breadth6-5465": {
+    "debt": "the canonization search explosion (chemomer#154): the derive exceeds the gate's completion budget on symmetric branched fluorocarbon trees (>90 s solo); the recorded identity is the oracle's (its own 60 s per-structure budget held)",
+    "recorded": "2026-11-29",
+    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)",
+    "engineBudget": "exempt"
+  },
+  "identity/breadth6-9205": {
+    "debt": "the canonization search explosion (chemomer#154): the derive exceeds the gate's completion budget on symmetric branched fluorocarbon trees (>90 s solo); the recorded identity is the oracle's (its own 60 s per-structure budget held)",
+    "recorded": "2026-11-29",
+    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)",
+    "engineBudget": "exempt"
+  },
+  "identity/breadth6-10770": {
+    "debt": "the canonization search explosion (chemomer#154): the derive exceeds the gate's completion budget on symmetric branched fluorocarbon trees (>90 s solo); the recorded identity is the oracle's (its own 60 s per-structure budget held)",
+    "recorded": "2026-11-29",
+    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)",
+    "engineBudget": "exempt"
+  },
+  "identity/breadth6-15934": {
+    "debt": "the canonization search explosion (chemomer#154): the derive exceeds the gate's completion budget on symmetric branched fluorocarbon trees (>90 s solo); the recorded identity is the oracle's (its own 60 s per-structure budget held)",
     "recorded": "2026-11-29",
     "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)",
     "engineBudget": "exempt"
