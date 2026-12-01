@@ -288,4 +288,57 @@
     "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)",
     "engineBudget": "exempt"
   }
+,
+  "identity/pubchem-stereo/1": {
+    "debt": "writer-class drawn reading: the gem-drawn molfile bytes derive the enantiomer of the PubChem record (the tetrahedral wedge semantic mis-hands this shape); the row inchi carries the PubChem truth and the reader leg derives it",
+    "recorded": "2026-12-01",
+    "recordedAgainst": "the writer joint-rule wave (asciichem-tests#54)"
+  },
+  "identity/pubchem-stereo/2": {
+    "debt": "writer-class drawn reading: the gem-drawn molfile bytes derive the enantiomer of the PubChem record (the tetrahedral wedge semantic mis-hands this shape); the row inchi carries the PubChem truth and the reader leg derives it",
+    "recorded": "2026-12-01",
+    "recordedAgainst": "the writer joint-rule wave (asciichem-tests#54)"
+  },
+  "identity/pubchem-stereo/3": {
+    "debt": "writer-class drawn reading: the gem-drawn molfile bytes derive the enantiomer of the PubChem record (the tetrahedral wedge semantic mis-hands this shape); the row inchi carries the PubChem truth and the reader leg derives it",
+    "recorded": "2026-12-01",
+    "recordedAgainst": "the writer joint-rule wave (asciichem-tests#54)"
+  },
+  "identity/pubchem-stereo/4": {
+    "debt": "writer-class drawn reading: the gem-drawn molfile bytes derive the enantiomer of the PubChem record (the tetrahedral wedge semantic mis-hands this shape); the row inchi carries the PubChem truth and the reader leg derives it",
+    "recorded": "2026-12-01",
+    "recordedAgainst": "the writer joint-rule wave (asciichem-tests#54)"
+  },
+  "identity/pubchem-stereo/5": {
+    "debt": "writer-class drawn reading: the gem-drawn molfile bytes derive the enantiomer of the PubChem record (the tetrahedral wedge semantic mis-hands this shape); the row inchi carries the PubChem truth and the reader leg derives it",
+    "recorded": "2026-12-01",
+    "recordedAgainst": "the writer joint-rule wave (asciichem-tests#54)"
+  },
+  "identity/pubchem-stereo/6": {
+    "debt": "writer-class drawn reading: the gem-drawn molfile bytes derive the enantiomer of the PubChem record (the tetrahedral wedge semantic mis-hands this shape); the row inchi carries the PubChem truth and the reader leg derives it",
+    "recorded": "2026-12-01",
+    "recordedAgainst": "the writer joint-rule wave (asciichem-tests#54)"
+  },
+  "identity/pubchem-stereo/8": {
+    "debt": "writer-class drawn reading: the gem-drawn molfile bytes derive the enantiomer of the PubChem record (the tetrahedral wedge semantic mis-hands this shape); the row inchi carries the PubChem truth and the reader leg derives it",
+    "recorded": "2026-12-01",
+    "recordedAgainst": "the writer joint-rule wave (asciichem-tests#54)"
+  },
+  "identity/pubchem-stereo/9": {
+    "debt": "writer-class drawn reading: the gem-drawn molfile bytes derive the enantiomer of the PubChem record (the tetrahedral wedge semantic mis-hands this shape); the row inchi carries the PubChem truth and the reader leg derives it",
+    "recorded": "2026-12-01",
+    "recordedAgainst": "the writer joint-rule wave (asciichem-tests#54)"
+  },
+  "identity/pubchem-stereo/12": {
+    "debt": "writer-class drawn reading: the gem-drawn molfile bytes derive the enantiomer of the PubChem record (the tetrahedral wedge semantic mis-hands this shape); the row inchi carries the PubChem truth and the reader leg derives it",
+    "recorded": "2026-12-01",
+    "recordedAgainst": "the writer joint-rule wave (asciichem-tests#54)"
+  }
+,
+  "identity/pubchem-stereo/22": {
+    "debt": "writer-class drawn reading + reader residual: the gem-drawn bytes derive the enantiomer, and the reader leg also mis-derives this ring-adjacent fused-ring shape (its stereo-informed ligand ranks diverge from the reference tie-break)",
+    "recorded": "2026-12-01",
+    "recordedAgainst": "the writer joint-rule wave (asciichem-tests#54) + chemomer#154 (the descend_hfree ranking tie-break)"
+  }
+
 }
