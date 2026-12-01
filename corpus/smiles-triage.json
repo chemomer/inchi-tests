@@ -1,2 +1,17 @@
 {
+  "identity/pubchem-stereo/22": {
+    "debt": "reader residual (chemomer#159 scope): the ring-adjacent fused-ring stereo pair derives the enantiomer - the synthesis marks are faithful but the stereo-informed ligand ranks diverge from the reference tie-break in the winner verdict",
+    "recorded": "2026-12-01",
+    "recordedAgainst": "chemomer#154 (the descend_hfree ranking tie-break)"
+  },
+  "identity/l-alanine": {
+    "debt": "writer-class recording: the recorded inchi came through the gem writer drawn bytes, which describe the enantiomer of the row smiles (the tetrahedral wedge semantic mis-hands this shape); the reader derives the PubChem truth and will match once the writer wave re-records the bytes (the reader derives InChI=1S/C3H7NO2/c1-2(4)3(5)6/h2H,4H2,1H3,(H,5,6)/t2-/m0/s1)",
+    "recorded": "2026-12-01",
+    "recordedAgainst": "the writer joint-rule wave (asciichem-tests#54)"
+  },
+  "identity/d-alanine": {
+    "debt": "writer-class recording: the recorded inchi came through the gem writer drawn bytes, which describe the enantiomer of the row smiles (the tetrahedral wedge semantic mis-hands this shape); the reader derives the PubChem truth and will match once the writer wave re-records the bytes (the reader derives InChI=1S/C3H7NO2/c1-2(4)3(5)6/h2H,4H2,1H3,(H,5,6)/t2-/m1/s1)",
+    "recorded": "2026-12-01",
+    "recordedAgainst": "the writer joint-rule wave (asciichem-tests#54)"
+  }
 }
