@@ -203,10 +203,5 @@
     "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
     "recorded": "2026-11-29",
     "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
-  "identity/pubchem-stereo/22": {
-    "debt": "writer-class drawn reading + reader residual: the gem-drawn bytes derive the enantiomer, and the reader leg also mis-derives this ring-adjacent fused-ring shape (its stereo-informed ligand ranks diverge from the reference tie-break)",
-    "recorded": "2026-12-01",
-    "recordedAgainst": "the writer joint-rule wave (asciichem-tests#54) + chemomer#154 (the descend_hfree ranking tie-break)"
   }
 }
