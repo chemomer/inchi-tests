@@ -1,7 +1,1 @@
-{
-  "identity/pubchem-stereo/22": {
-    "debt": "reader residual (chemomer#159 scope): the ring-adjacent fused-ring stereo pair derives the enantiomer - the synthesis marks are faithful but the stereo-informed ligand ranks diverge from the reference tie-break in the winner verdict",
-    "recorded": "2026-12-01",
-    "recordedAgainst": "chemomer#154 (the descend_hfree ranking tie-break)"
-  }
-}
+{}
