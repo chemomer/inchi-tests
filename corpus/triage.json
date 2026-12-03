@@ -1,30 +1,5 @@
 {
-  "identity/breadth5-153": {
-    "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
-    "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
-  "identity/breadth5-6778": {
-    "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
-    "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
   "identity/breadth5-7348": {
-    "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
-    "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
-  "identity/breadth5-7709": {
-    "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
-    "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
-  "identity/breadth5-12244": {
-    "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
-    "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
-  "identity/breadth6-466": {
     "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
     "recorded": "2026-11-29",
     "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
@@ -34,47 +9,7 @@
     "recorded": "2026-11-29",
     "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
   },
-  "identity/breadth6-3861": {
-    "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
-    "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
-  "identity/breadth6-4760": {
-    "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
-    "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
   "identity/breadth6-7059": {
-    "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
-    "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
-  "identity/breadth6-8458": {
-    "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
-    "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
-  "identity/breadth6-8760": {
-    "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
-    "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
-  "identity/breadth6-12370": {
-    "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
-    "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
-  "identity/breadth6-14169": {
-    "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
-    "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
-  "identity/breadth6-16512": {
-    "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
-    "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
-  "identity/breadth6-16942": {
     "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
     "recorded": "2026-11-29",
     "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
@@ -95,71 +30,6 @@
     "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
   },
   "identity/breadth6-19836": {
-    "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
-    "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
-  "identity/breadth6-20515": {
-    "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
-    "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
-  "identity/breadth6-21298": {
-    "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
-    "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
-  "identity/breadth7-3921": {
-    "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
-    "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
-  "identity/breadth7-6250": {
-    "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
-    "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
-  "identity/breadth7-6260": {
-    "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
-    "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
-  "identity/breadth7-11327": {
-    "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
-    "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
-  "identity/breadth7-11328": {
-    "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
-    "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
-  "identity/breadth7-11994": {
-    "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
-    "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
-  "identity/breadth7-11995": {
-    "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
-    "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
-  "identity/breadth7-12327": {
-    "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
-    "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
-  "identity/breadth7-12568": {
-    "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
-    "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
-  "identity/breadth7-13916": {
-    "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
-    "recorded": "2026-11-29",
-    "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
-  },
-  "identity/breadth7-13945": {
     "debt": "mobile-H tautomer grouping (the breadth-scale perception class): the assembled /h groups the labile hydrogens differently from the oracle's recording \u2014 a fixed-H + smaller mobile group where the engine emits one wider mobile group",
     "recorded": "2026-11-29",
     "recordedAgainst": "inchi-tests v0.3.52 (the breadth tranches)"
