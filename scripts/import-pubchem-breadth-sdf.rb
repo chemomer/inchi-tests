@@ -12,6 +12,18 @@
 # regardless of how the run orders or drops them.
 #
 #   ruby scripts/import-pubchem-breadth-sdf.rb START STEP CANDIDATES LIMIT OUT.json [TRIAGE.log] [PREFIX]
+#
+# Two environment switches serve the chiral harvest — the tranche the
+# unlaid importer could never record (a zero-coordinate molfile carries
+# no hand for the oracle to read, so every stereo row disagreed and
+# landed in the triage log):
+#
+#   LAID=1    the gem writes laid molfiles (layout: true — the stereo
+#             construction draws each centre's geometry), so the
+#             oracle reads the /t and /b layers;
+#   STEREO=1  only stereo-marked sources are ingested (SMILES carrying
+#             @, / or \) — the harvest spends its candidates on the
+#             rows the unlaid tranches dropped.
 
 require 'net/http'
 require 'json'
@@ -75,10 +87,15 @@ warn "candidate structures: #{triples.length}"
 
 # Phase 2: gem ingest, organic filter, molfile emission — the
 # ingestion is in-memory; the oracle reads the Sdf.
+laid = ENV.key?('LAID')
+stereo_only = ENV.key?('STEREO')
+stereo_marked = /[@\/\\]/
 ingested = {} # cid => [smiles, molfile, tags]
 skips = { parse: 0, elements: 0 }
 triples.each do |cid, (smiles, _pubchem_inchi, _pubchem_key)|
   break if ingested.length >= limit * 5
+
+  next if stereo_only && !stereo_marked.match?(smiles)
 
   molecule = begin
     AsciiChem.parse_smiles(smiles).nodes.first
@@ -93,9 +110,9 @@ triples.each do |cid, (smiles, _pubchem_inchi, _pubchem_key)|
     next
   end
   tags = atoms.any? { |a| %w[S P].include?(a.element) } ? ['m3'] : []
-  ingested[cid] = [smiles, AsciiChem::Molfile.write(molecule, layout: false), tags]
+  ingested[cid] = [smiles, AsciiChem::Molfile.write(molecule, layout: laid), tags]
 end
-warn "ingested #{ingested.length}; skips #{skips.inspect}"
+warn "ingested #{ingested.length} (laid: #{laid}, stereo-only: #{stereo_only}); skips #{skips.inspect}"
 
 # Phase 3: the oracle reads the ingested list through SEGMENTED Sdf
 # runs — one subprocess per segment instead of per structure. Within a
