@@ -67,7 +67,8 @@ M4 stereo → M5 InChIKey → bindings. The corpus grows with each
 milestone: 1559 fixtures through the stereo/E/Z tranches (v0.2.5),
 3559 with the breadth2 scaling tranche (v0.3.0), 5559 with the
 breadth3 tranche (v0.3.1), 109,520 with the breadth4–8 SDF-batch
-tranches (v0.3.52) — the ≥100k breadth target closed; the family
+tranches (v0.3.52) — the ≥100k breadth target closed; 2,600 more
+with the chiral breadth tranche (v0.3.64), 112,142 in all. The family
 gates fan out over the cores (rayon in the consuming engines' CI).
 
 ## Recording
@@ -96,3 +97,14 @@ issue).
 records only gem→oracle agreements; disagreements count in the run
 log and surface as triage entries or bug fixes through the engines'
 gates.
+
+The chiral breadth tranche (`identity-breadth10.json`, 2,600
+fixtures) is the importer's `LAID=1 STEREO=1` harvest: the spend
+falls on stereo-marked PubChem sources, the gem draws each laid
+molfile with its wedges, and a row records only when the gem's own
+InChI, the oracle's reading of that drawing and PubChem's recorded
+InChIKey agree — so every `/t`, `/b` and `?` in the tranche is a
+hand the oracle read off a laid drawing. The harvest's gem-writer
+triage (436 candidate rows where the oracle's reading of the gem's
+drawing disagrees with PubChem — mostly hands the laid writer left
+undefined) stays in the recording run's log; nothing triaged ships.
