@@ -68,8 +68,10 @@ milestone: 1559 fixtures through the stereo/E/Z tranches (v0.2.5),
 3559 with the breadth2 scaling tranche (v0.3.0), 5559 with the
 breadth3 tranche (v0.3.1), 109,520 with the breadth4–8 SDF-batch
 tranches (v0.3.52) — the ≥100k breadth target closed; 2,600 more
-with the chiral breadth tranche (v0.3.64), 112,142 in all. The family
-gates fan out over the cores (rayon in the consuming engines' CI).
+with the chiral breadth tranche (v0.3.64) and 3,764 with its
+re-harvest under the corrected laid writer (v0.3.65), 115,906 in all.
+The family gates fan out over the cores (rayon in the consuming
+engines' CI).
 
 ## Recording
 
@@ -108,3 +110,27 @@ hand the oracle read off a laid drawing. The harvest's gem-writer
 triage (436 candidate rows where the oracle's reading of the gem's
 drawing disagrees with PubChem — mostly hands the laid writer left
 undefined) stays in the recording run's log; nothing triaged ships.
+
+The re-harvest (`identity-breadth11.json`, 3,764 fixtures) runs the
+same window again once the gem's laid writer reads its own drawings
+(asciichem-ruby#239): the 2,600 rows return with corrected drawings
+and 1,164 more record — the quaternary centres that used to draw as
+their own mirror image, and the part of the window the first pass's
+row cap never reached. 165 candidates triage and nothing triaged
+ships: 88 are salts and solvates the importer cannot match by
+construction (it ingests a record's first component only); 34 differ
+at a tetrahedral centre — 32 fused-polycycle drawings the reference
+still cannot read under the string-order layout (two of them with a
+wrong hand beside), 2 of the formula class below; 30 in the
+double-bond layer — 17 PubChem records whose own InChI carries no
+`/b` layer, 6 that mark a bond unknown, 4 drawn on the opposite side,
+3 that differ otherwise; 11 formula rows where the gem grants bracket
+atoms implicit hydrogens their brackets did not give (asciichem-ruby#243);
+3 isotope rows where the gem writes more isotopes on one `M  ISO` line
+than the reference reads (asciichem-ruby#242); 1 three-ligand centre
+that starts its SMILES component, drawn as its mirror
+(asciichem-ruby#241). Two triple-agreement rows are held back until
+the engine reads them — chemomer#178 (allene axial stereo, the `?`
+the reference lists at the cumulene centre) and chemomer#179 (the
+macrocycle `C=N` bonds the reference removes as non-stereogenic) —
+with their reproductions in the recording run's output.
