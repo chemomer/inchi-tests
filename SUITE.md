@@ -69,8 +69,9 @@ milestone: 1559 fixtures through the stereo/E/Z tranches (v0.2.5),
 breadth3 tranche (v0.3.1), 109,520 with the breadth4–8 SDF-batch
 tranches (v0.3.52) — the ≥100k breadth target closed; 2,600 more
 with the chiral breadth tranche (v0.3.64), 3,764 with its re-harvest
-under the corrected laid writer (v0.3.65) and 13 with the writer-fix
-follow-up (v0.3.66), 115,919 in all. The family gates fan out over
+under the corrected laid writer (v0.3.65), 13 with the writer-fix
+follow-up (v0.3.66) and 1 with the engine's deuterium-token fix
+(v0.3.67), 115,920 in all. The family gates fan out over
 the cores (rayon in the consuming engines' CI).
 
 ## Recording
@@ -144,9 +145,10 @@ state, and the valence column carries them across the molfile — two of
 the three deuterated rows, whose isotope layer the reference now reads
 off a property block wrapped at the format's eight entries a line, and
 the first-atom mirror row the mark rule fixes. The third deuterated
-row is held back on the engine's isotopic layer alone (chemomer#181:
-the D count rides the atom's token in the reference, the engine splits
-it off). The remaining 150 triage rows stay out of the corpus's reach:
+row followed once the engine's isotopic layer packed the D count onto
+the atom's token the reference's way (chemomer#181, fixed by
+chemomer#183; recorded as `identity-breadth13.json`). The remaining 150
+triage rows stay out of the corpus's reach:
 the salts and solvates the importer cannot match, the fused polycycles
 the reference cannot read under the string-order layout, and the
 PubChem-side double-bond classes.
