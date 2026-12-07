@@ -68,10 +68,10 @@ milestone: 1559 fixtures through the stereo/E/Z tranches (v0.2.5),
 3559 with the breadth2 scaling tranche (v0.3.0), 5559 with the
 breadth3 tranche (v0.3.1), 109,520 with the breadth4–8 SDF-batch
 tranches (v0.3.52) — the ≥100k breadth target closed; 2,600 more
-with the chiral breadth tranche (v0.3.64) and 3,764 with its
-re-harvest under the corrected laid writer (v0.3.65), 115,906 in all.
-The family gates fan out over the cores (rayon in the consuming
-engines' CI).
+with the chiral breadth tranche (v0.3.64), 3,764 with its re-harvest
+under the corrected laid writer (v0.3.65) and 13 with the writer-fix
+follow-up (v0.3.66), 115,919 in all. The family gates fan out over
+the cores (rayon in the consuming engines' CI).
 
 ## Recording
 
@@ -117,8 +117,9 @@ same window again once the gem's laid writer reads its own drawings
 and 1,164 more record — the quaternary centres that used to draw as
 their own mirror image, and the part of the window the first pass's
 row cap never reached. 165 candidates triage and nothing triaged
-ships: 88 are salts and solvates the importer cannot match by
-construction (it ingests a record's first component only); 34 differ
+ships in this tranche: 88 are salts and solvates the importer cannot
+match by construction (it ingests a record's first component only); 34
+differ
 at a tetrahedral centre — 32 fused-polycycle drawings the reference
 still cannot read under the string-order layout (two of them with a
 wrong hand beside), 2 of the formula class below; 30 in the
@@ -134,3 +135,18 @@ the engine reads them — chemomer#178 (allene axial stereo, the `?`
 the reference lists at the cumulene centre) and chemomer#179 (the
 macrocycle `C=N` bonds the reference removes as non-stereogenic) —
 with their reproductions in the recording run's output.
+
+The follow-up (`identity-breadth12.json`, 13 fixtures) records the
+triage rows the gem's writer fixes made recordable (asciichem-ruby#244,
+asciichem-ruby#245): the eleven bracket-hydrogen and radical rows —
+a SMILES bracket atom now carries exactly the hydrogens its brackets
+state, and the valence column carries them across the molfile — two of
+the three deuterated rows, whose isotope layer the reference now reads
+off a property block wrapped at the format's eight entries a line, and
+the first-atom mirror row the mark rule fixes. The third deuterated
+row is held back on the engine's isotopic layer alone (chemomer#181:
+the D count rides the atom's token in the reference, the engine splits
+it off). The remaining 150 triage rows stay out of the corpus's reach:
+the salts and solvates the importer cannot match, the fused polycycles
+the reference cannot read under the string-order layout, and the
+PubChem-side double-bond classes.
