@@ -70,8 +70,8 @@ breadth3 tranche (v0.3.1), 109,520 with the breadth4–8 SDF-batch
 tranches (v0.3.52) — the ≥100k breadth target closed; 2,600 more
 with the chiral breadth tranche (v0.3.64), 3,764 with its re-harvest
 under the corrected laid writer (v0.3.65), 13 with the writer-fix
-follow-up (v0.3.66) and 1 with the engine's deuterium-token fix
-(v0.3.67), 115,920 in all. The family gates fan out over
+follow-up (v0.3.66), 1 with the engine's deuterium-token fix (v0.3.67)
+and 1 with the allene axial stereo port (v0.3.68), 115,921 in all. The family gates fan out over
 the cores (rayon in the consuming engines' CI).
 
 ## Recording
@@ -147,8 +147,14 @@ off a property block wrapped at the format's eight entries a line, and
 the first-atom mirror row the mark rule fixes. The third deuterated
 row followed once the engine's isotopic layer packed the D count onto
 the atom's token the reference's way (chemomer#181, fixed by
-chemomer#183; recorded as `identity-breadth13.json`). The remaining 150
-triage rows stay out of the corpus's reach:
+chemomer#183; recorded as `identity-breadth13.json`), and the
+ring-allene row once the engine treated an odd cumulene chain as a
+stereocentre at its middle atom, undefined from a flat drawing
+(chemomer#178, fixed by chemomer#185; recorded as
+`identity-breadth14.json`). One recorded row remains held: the
+macrocycle's `C=N` bonds the reference's symmetry walk removes
+(chemomer#179). The remaining 150 triage rows stay out of the
+corpus's reach:
 the salts and solvates the importer cannot match, the fused polycycles
 the reference cannot read under the string-order layout, and the
 PubChem-side double-bond classes.
