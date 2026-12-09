@@ -30,6 +30,31 @@ require 'json'
 require 'tmpdir'
 require 'asciichem'
 
+# The elkrb-base second-chance draw: the stereo wedge reader reads
+# over the elkrb backend's own coordinates instead of the string-order
+# stereo construction — the fused-polycycle second chance (the
+# recordings' identity-breadth17). The recording pipeline arbitrates
+# it through the oracle; the gem's laid convention stays byte-stable.
+class ElkrbBaseWriter < AsciiChem::Molfile::Writer
+  private
+
+  def synthesize_stereo(atoms, edges)
+    super(atoms, edges)
+    nodes = @molecule.is_a?(AsciiChem::Model::Formula) ? @molecule.nodes.grep(AsciiChem::Model::Molecule) : [@molecule]
+    positions = []
+    offset_x = 0.0
+    nodes.each do |molecule|
+      laid = AsciiChem::Layout.layout(molecule).atoms
+      next if laid.empty?
+
+      positions.concat(laid.map { |atom| [atom.x + offset_x, atom.y] })
+      offset_x += laid.map(&:x).max + 1.5
+    end
+    positions.concat(Array.new(atoms.length - positions.length, [0.0, 0.0]))
+    @synthesis_positions = positions
+  end
+end
+
 start_cid = ARGV[0].to_i
 step = ARGV[1].to_i
 candidates = ARGV[2].to_i
@@ -91,26 +116,34 @@ laid = ENV.key?('LAID')
 stereo_only = ENV.key?('STEREO')
 stereo_marked = /[@\/\\]/
 ingested = {} # cid => [smiles, molfile, tags]
+ingested_nodes = {} # cid => the model node (Molecule or pooled Formula)
 skips = { parse: 0, elements: 0 }
 triples.each do |cid, (smiles, _pubchem_inchi, _pubchem_key)|
   break if ingested.length >= limit * 5
 
   next if stereo_only && !stereo_marked.match?(smiles)
 
-  molecule = begin
-    AsciiChem.parse_smiles(smiles).nodes.first
+  # A multi-component record pools its dot components into one
+  # molfile (the V2000 way to carry disconnected components) so the
+  # identifier can match the record's own multi-component InChI; a
+  # single-component record writes its molecule as before.
+  formula = begin
+    AsciiChem.parse_smiles(smiles)
   rescue AsciiChem::Error
     skips[:parse] += 1
     next
   end
-  atoms = AsciiChem::Structure::Graph.build!(molecule).first
+  components = formula.nodes.grep(AsciiChem::Model::Molecule)
+  node = components.length > 1 ? formula : components.first
+  atoms = components.flat_map { |molecule| AsciiChem::Structure::Graph.build!(molecule).first }
   elements = atoms.map(&:element).uniq.join
   unless organic.match?(elements)
     skips[:elements] += 1
     next
   end
   tags = atoms.any? { |a| %w[S P].include?(a.element) } ? ['m3'] : []
-  ingested[cid] = [smiles, AsciiChem::Molfile.write(molecule, layout: laid), tags]
+  ingested[cid] = [smiles, AsciiChem::Molfile.write(node, layout: laid), tags]
+  ingested_nodes[cid] = node
 end
 warn "ingested #{ingested.length} (laid: #{laid}, stereo-only: #{stereo_only}); skips #{skips.inspect}"
 
@@ -124,6 +157,7 @@ warn "ingested #{ingested.length} (laid: #{laid}, stereo-only: #{stereo_only}); 
 SEGMENT = 500
 rows = []
 disagreements = []
+retried = []
 skips[:oracle_error] = 0
 Dir.mktmpdir do |dir|
   ingested.each_slice(SEGMENT).with_index do |segment, seg_index|
@@ -159,6 +193,25 @@ Dir.mktmpdir do |dir|
         next
       end
       if oracle_inchi != pubchem_inchi || oracle_key != pubchem_key
+        # The second chance: re-draw with the elkrb base (the fused-
+        # polycycle and multi-component second chance) and re-run the
+        # oracle on the single record; a match records the elkrb
+        # drawing.
+        elkrb = ElkrbBaseWriter.new(node).write
+        File.write(File.join(dir, 'retry.mol'), elkrb)
+        system('inchi-1', File.join(dir, 'retry.mol'), out, log,
+               '-AuxNone', '-NoLabels', '-Key', out: File::NULL, err: File::NULL)
+        retried_text = File.read(out)
+        retry_inchi = retried_text[/^InChI=\S+/]
+        retry_key = retried_text[/^InChIKey=(\S+)/, 1]
+        if retry_inchi == pubchem_inchi && retry_key == pubchem_key
+          retried << cid
+          rows << { 'id' => "identity/#{prefix}-#{rows.length + 1}", 'structureClass' => 'breadth',
+                    'tags' => tags, 'smiles' => smiles, 'molfile' => elkrb,
+                    'inchi' => retry_inchi, 'inchikey' => retry_key }
+          break if rows.length >= limit
+          next
+        end
         disagreements << { smiles: smiles, pubchem: pubchem_inchi, oracle: oracle_inchi }
         next
       end
@@ -171,6 +224,6 @@ Dir.mktmpdir do |dir|
   end
 end
 
-warn "recorded #{rows.length}; disagreements #{disagreements.length}; skips #{skips.inspect}"
+warn "recorded #{rows.length} (#{retried.length} on the elkrb base); disagreements #{disagreements.length}; skips #{skips.inspect}"
 File.write(out_path, JSON.pretty_generate(rows) + "\n")
 File.write(triage_path, disagreements.map(&:inspect).join("\n") + "\n") if triage_path
