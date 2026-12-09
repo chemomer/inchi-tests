@@ -72,8 +72,9 @@ with the chiral breadth tranche (v0.3.64), 3,764 with its re-harvest
 under the corrected laid writer (v0.3.65), 13 with the writer-fix
 follow-up (v0.3.66), 1 with the engine's deuterium-token fix (v0.3.67),
 1 with the allene axial stereo port (v0.3.68), 1 with the tautomer
-deck's BOND_TAUTOM seeding (v0.3.69) and 78 with the pooled-component
-molfiles (v0.3.70), 116,000 in all. The family gates fan out over
+deck's BOND_TAUTOM seeding (v0.3.69), 78 with the pooled-component
+molfiles (v0.3.70) and 43 with the recording-time elkrb base (v0.3.71),
+116,043 in all. The family gates fan out over
 the cores (rayon in the consuming engines' CI).
 
 ## Recording
@@ -165,6 +166,10 @@ importer match a multi-component record's own InChI
 (asciichem-ruby#248) — and the engine's /m and /s layers printed the
 reference's component conventions (chemomer#189; recorded as
 `identity-breadth16.json`, 78 fixtures, 74 of them multi-component).
-The remaining 72 triage rows stay out of the corpus's reach: the
-fused polycycles the reference cannot read under the string-order
-layout, and the PubChem-side double-bond classes.
+The fused polycycles followed once the recording pipeline drew them on
+the elkrb backend's own coordinates — the wedge reader reads whatever
+base it is given, and the elkrb geometry de-crowds the string-order
+axis's fused rings (`identity-breadth17.json`, 43 fixtures; the
+variant base lives in the tranche builder, the gem's laid convention
+stays byte-stable). The remaining 29 triage rows are the PubChem-side
+double-bond classes.
