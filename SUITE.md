@@ -73,8 +73,8 @@ under the corrected laid writer (v0.3.65), 13 with the writer-fix
 follow-up (v0.3.66), 1 with the engine's deuterium-token fix (v0.3.67),
 1 with the allene axial stereo port (v0.3.68), 1 with the tautomer
 deck's BOND_TAUTOM seeding (v0.3.69), 78 with the pooled-component
-molfiles (v0.3.70) and 43 with the recording-time elkrb base (v0.3.71),
-116,043 in all. The family gates fan out over
+molfiles (v0.3.70), 43 with the recording-time elkrb base (v0.3.71)
+and 4 with the engine's /s collapse (v0.3.72), 116,047 in all. The family gates fan out over
 the cores (rayon in the consuming engines' CI).
 
 ## Recording
@@ -171,5 +171,14 @@ the elkrb backend's own coordinates — the wedge reader reads whatever
 base it is given, and the elkrb geometry de-crowds the string-order
 axis's fused rings (`identity-breadth17.json`, 43 fixtures; the
 variant base lives in the tranche builder, the gem's laid convention
-stays byte-stable). The remaining 29 triage rows are the PubChem-side
-double-bond classes.
+stays byte-stable). The multi-component rows whose every layer but /s
+matched followed the engine's /s collapse (`identity-breadth18.json`,
+4 fixtures). The remaining 25 triage rows stay open as gem/engine
+debt, NOT as upstream inconsistency: the RDKit cross-check derives
+PubChem's exact InChI from PubChem's own SMILES for every one of
+them — the records are internally consistent — so the gap is our
+side: the laid writer over-assigns stereo (draws defined wedges and
+sides for SMILES marks that do not transfer to the InChI, e.g. rings
+whose direction marks do not close) and the engine's perception of
+the crowded axis drawings diverges from the oracle on multi-component
+macrolides. Both decodes are future work.
