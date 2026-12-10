@@ -172,8 +172,12 @@ base it is given, and the elkrb geometry de-crowds the string-order
 axis's fused rings (`identity-breadth17.json`, 43 fixtures; the
 variant base lives in the tranche builder, the gem's laid convention
 stays byte-stable). The multi-component rows whose every layer but /s
-matched followed the engine's /s collapse (`identity-breadth18.json`,
-4 fixtures). The remaining 25 triage rows stay open as gem/engine
+matched were recorded on the engine's /s collapse (`identity-breadth18.json`,
+4 fixtures); the rows themselves ride the dated triage ledger — the /s
+fix is real (breadth16's identical-component /s types collapse), but
+these four also need the /t n*-multiplier groups, the /i exchange
+layer, and the implicit proton carrier before the engine assembles
+them byte-for-byte. The remaining 25 triage rows stay open as gem/engine
 debt, NOT as upstream inconsistency: the RDKit cross-check derives
 PubChem's exact InChI from PubChem's own SMILES for every one of
 them — the records are internally consistent — so the gap is our
