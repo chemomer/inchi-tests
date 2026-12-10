@@ -1,1 +1,22 @@
-{}
+{
+ "identity/breadth18-1": {
+  "debt": "the /s-collapse follow-up tranche: recorded truth the engine does not yet assemble (dated, decoded debts; retire when the legs land) \u2014 the multi-component /i exchange layer: the engine omits the third component's `/i;;1+1` exchange group entirely",
+  "recorded": "2026-12-10",
+  "recordedAgainst": "inchi-tests v0.3.72 (the /s-collapse follow-up tranche)"
+ },
+ "identity/breadth18-2": {
+  "debt": "the /s-collapse follow-up tranche: recorded truth the engine does not yet assemble (dated, decoded debts; retire when the legs land) \u2014 the /t n*-multiplier groups and the /m inversion-bit positions: the engine spells the first /t field without its `2*` pairing and places the /m bits one slot off (/m1100 vs the oracle's /m1010)",
+  "recorded": "2026-12-10",
+  "recordedAgainst": "inchi-tests v0.3.72 (the /s-collapse follow-up tranche)"
+ },
+ "identity/breadth18-3": {
+  "debt": "the /s-collapse follow-up tranche: recorded truth the engine does not yet assemble (dated, decoded debts; retire when the legs land) \u2014 the /t n*-multiplier groups and the /m inversion-bit positions: the engine spells the first /t field without its `2*` pairing and places the /m bits one slot off (/m1100 vs the oracle's /m1010)",
+  "recorded": "2026-12-10",
+  "recordedAgainst": "inchi-tests v0.3.72 (the /s-collapse follow-up tranche)"
+ },
+ "identity/breadth18-4": {
+  "debt": "the /s-collapse follow-up tranche: recorded truth the engine does not yet assemble (dated, decoded debts; retire when the legs land) \u2014 the protonation carrier: the engine emits the four protons as an explicit `.4H` component (q 4*+1) instead of keeping them implicit under /p+4, and garbles the /t fields with it",
+  "recorded": "2026-12-10",
+  "recordedAgainst": "inchi-tests v0.3.72 (the /s-collapse follow-up tranche)"
+ }
+}
