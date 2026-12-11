@@ -196,8 +196,9 @@ Dir.mktmpdir do |dir|
         # The second chance: re-draw with the elkrb base (the fused-
         # polycycle and multi-component second chance) and re-run the
         # oracle on the single record; a match records the elkrb
-        # drawing.
-        elkrb = ElkrbBaseWriter.new(node).write
+        # drawing. The node comes from the ingest bookkeeping — this
+        # record's own parsed model, never a stale loop variable.
+        elkrb = ElkrbBaseWriter.new(ingested_nodes[cid]).write
         File.write(File.join(dir, 'retry.mol'), elkrb)
         system('inchi-1', File.join(dir, 'retry.mol'), out, log,
                '-AuxNone', '-NoLabels', '-Key', out: File::NULL, err: File::NULL)
