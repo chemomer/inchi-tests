@@ -173,11 +173,16 @@ axis's fused rings (`identity-breadth17.json`, 43 fixtures; the
 variant base lives in the tranche builder, the gem's laid convention
 stays byte-stable). The multi-component rows whose every layer but /s
 matched were recorded on the engine's /s collapse (`identity-breadth18.json`,
-4 fixtures); the rows themselves ride the dated triage ledger — the /s
-fix is real (breadth16's identical-component /s types collapse), but
-these four also need the /t n*-multiplier groups, the /i exchange
-layer, and the implicit proton carrier before the engine assembles
-them byte-for-byte. The remaining 25 triage rows stay open as gem/engine
+4 fixtures) and ride no longer: the three legs they still needed landed
+and the ledger is clear — identical components order by their stereo
+parity bits (a class whose center differs from its first precedes the
+same-handed class, the m1 twin precedes its m0 twin, the defined twin
+precedes the stereo-free one), the isotope layer speaks every element's
+standard mass (the reference's average-mass table — `99Tc` prints
+`/i;;1+1`; Br's 80 and Se's 79 corrected on the way), and an isolated
+positively charged hydrogen atom is a free proton (it leaves the
+formula and rides `/p` — the Ti chelate's four print `/p+4`, a lone
+one prints bare `/p+1`). The remaining 25 triage rows stay open as gem/engine
 debt, NOT as upstream inconsistency: the RDKit cross-check derives
 PubChem's exact InChI from PubChem's own SMILES for every one of
 them — the records are internally consistent — so the gap is our
