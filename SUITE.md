@@ -203,3 +203,18 @@ it). The window records as `identity-breadth19.json` (829 fixtures,
 the corpus at 116,876; the engine derives all 829 byte-for-byte). What
 remains triaged in that window is the crowded-drawing `/t` class —
 the multi-component macrolide perception decode, still open.
+
+The macrolide half decoded a day later (2026-12-12, asciichem-ruby#254):
+the "crowded" mirrors were the POOLED WRITER dropping each later
+component's ring-closure reordering parity — `Atom#ligand_order` is
+component-local while the pooled neighbors speak global indices, so
+the delta lookup missed and the ring-closure centres drew mirrored.
+Fixed, the same window re-harvested: **842 recorded** (was 829),
+**3 triaged** (was 16) → `identity-breadth20.json` (13 fixtures, the
+corpus at 116,889). The three residual rows ride the dated triage
+ledger as the COMPONENT-ORDERING class: the reference orders
+multi-component records by each component's canonical/stereo
+connection table (identical twins by their stereo CT — the lexical
+compare behind `nCompInv2Abs`; near-identical constitutions ascending
+in the H layer), where the engine's fitted ordering key does not
+generalize. That ordering port is the open engine decode.
