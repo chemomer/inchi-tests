@@ -1,16 +1,6 @@
 {
- "identity/breadth20-5": {
-  "debt": "the breadth20 tranche's component-ordering class: the reference orders multi-component records by each component's canonical/stereo connection table \u2014 two enantiomeric twins order by their stereo CT (nNumber then t_parity, the lexical compare behind nCompInv2Abs); the engine's fitted (has-stereo, parity-bits, /m) key does not generalize to this pair's sign pattern",
-  "recorded": "2026-12-12",
-  "recordedAgainst": "inchi-tests v0.3.75 (the breadth20 tranche)"
- },
- "identity/breadth20-9": {
-  "debt": "the breadth20 tranche's component-ordering class: the reference orders multi-component records by each component's canonical/stereo connection table \u2014 the twins swap the same way as breadth20-5, and the /m bits follow the swapped order (recorded m10, engine m01)",
-  "recorded": "2026-12-12",
-  "recordedAgainst": "inchi-tests v0.3.75 (the breadth20 tranche)"
- },
  "identity/breadth20-13": {
-  "debt": "the breadth20 tranche's component-ordering class: the reference orders multi-component records by each component's canonical/stereo connection table \u2014 three constitutionally distinct components (C20H28N10O12P2; C20H29N5O14P2; C20H31N5O14P2): the reference orders the two near-identical ones ascending in the H layer (H29 before H31), the engine descending; the stereo slots follow the component order",
+  "debt": "the breadth20 tranche's constitutional component-ordering class: the reference orders near-identical constitutions by their canonical connection tables (here ascending in the H layer, C20H29N5O14P2 before C20H31N5O14P2); the engine orders them the other way and the stereo slots follow the component order",
   "recorded": "2026-12-12",
   "recordedAgainst": "inchi-tests v0.3.75 (the breadth20 tranche)"
  }
