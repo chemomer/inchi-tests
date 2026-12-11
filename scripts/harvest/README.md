@@ -43,6 +43,21 @@ the pooling and the elkrb second chance directly since inchi-tests#107;
 these builders remain the per-tranche provenance of what was recorded
 and why.
 
+## Classifying the triage log
+
+A harvest's disagreements land in its triage log
+(`{smiles: "…", pubchem: "…", oracle: "…"}` lines). Before decoding
+any of them, split the set with RDKit — the SMILES reference:
+
+```sh
+python3 scripts/harvest/classify-triage.py TRIAGE.log CORPUS_DIR
+```
+
+`ours` rows (RDKit derives PubChem's exact InChI; the gap is the
+writer or the engine) are decode work. `upstream` rows are records
+whose own SMILES contradicts their InChI — document the class, never
+contact PubChem.
+
 ## Writer-change verification
 
 A writer change is verified against the recorded drawings by re-deriving
