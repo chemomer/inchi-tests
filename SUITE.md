@@ -211,10 +211,11 @@ component-local while the pooled neighbors speak global indices, so
 the delta lookup missed and the ring-closure centres drew mirrored.
 Fixed, the same window re-harvested: **842 recorded** (was 829),
 **3 triaged** (was 16) → `identity-breadth20.json` (13 fixtures, the
-corpus at 116,889). The three residual rows ride the dated triage
-ledger as the COMPONENT-ORDERING class: the reference orders
-multi-component records by each component's canonical/stereo
-connection table (identical twins by their stereo CT — the lexical
-compare behind `nCompInv2Abs`; near-identical constitutions ascending
-in the H layer), where the engine's fitted ordering key does not
-generalize. That ordering port is the open engine decode.
+corpus at 116,889). Engine 1.1.16's stereo-CT ordering derives the
+enantiomeric twins among them (breadth20-5/9 retired at the gate's
+own demand); the ONE residual row (breadth20-13) rides the dated
+triage ledger as the constitutional COMPONENT-ORDERING class: the
+reference orders near-identical constitutions by their canonical
+connection tables (here ascending in the H layer, C20H29 before
+C20H31), where the engine's ordering does not yet follow. That
+ordering port is the open engine decode.
