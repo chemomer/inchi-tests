@@ -191,3 +191,15 @@ sides for SMILES marks that do not transfer to the InChI, e.g. rings
 whose direction marks do not close) and the engine's perception of
 the crowded axis drawings diverges from the oracle on multi-component
 macrolides. Both decodes are future work.
+
+The over-assignment decode landed (2026-12-11, asciichem-ruby#252): the
+dominant class was UNMARKED double bonds — the laid writer drew them
+with real geometry and the oracle read a DEFINED `/b` the record never
+had. An unmarked double bond now carries the crossed-bond code (V2000
+stereo 3, "either"), and the class records: the CID 150000/7 window's
+re-harvest went 800 → 829 recorded, 29 → 16 triaged (the elkrb second
+chance's need fell 55 → 35 — the crossing fixed rows that used to need
+it). The window records as `identity-breadth19.json` (829 fixtures,
+the corpus at 116,876; the engine derives all 829 byte-for-byte). What
+remains triaged in that window is the crowded-drawing `/t` class —
+the multi-component macrolide perception decode, still open.
