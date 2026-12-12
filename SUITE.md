@@ -222,3 +222,15 @@ counts, the elements in canonical-rank order, and the connection
 tables between them order the near-identical nucleotides by their
 skeletons. The ledger is empty again; the corpus gates nothing
 but derivable truth.
+
+The final three rows of the CID 150000/7 window closed the same day
+(2026-12-12): the gem writer's repair loop gained the 3-ligand
+bunched-arc rescue (a centre whose ligands sit inside a narrow arc
+beyond 200° swings a reserved ligand into the widest gap after the
+length-ratio gate clears) and a zero-step skip (a candidate already at
+its widest-gap midpoint advances to the next colliding neighbour
+instead of spinning in place). The window re-harvests at **845
+recorded, 0 triaged** → `identity-breadth21.json` (3 fixtures, the
+corpus at 116,892, ledger empty; every row triple-verified against
+oracle, PubChem InChI/InChIKey, and chemomer 1.1.18).
+
