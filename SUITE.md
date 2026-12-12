@@ -214,8 +214,11 @@ Fixed, the same window re-harvested: **842 recorded** (was 829),
 corpus at 116,889). Engine 1.1.16's stereo-CT ordering derives the
 enantiomeric twins among them (breadth20-5/9 retired at the gate's
 own demand); the ONE residual row (breadth20-13) rides the dated
-triage ledger as the constitutional COMPONENT-ORDERING class: the
-reference orders near-identical constitutions by their canonical
-connection tables (here ascending in the H layer, C20H29 before
-C20H31), where the engine's ordering does not yet follow. That
-ordering port is the open engine decode.
+triage ledger as the constitutional COMPONENT-ORDERING class — retired
+2026-12-12 (inchi-tests#117) once the engine's comparator spoke
+CompINChI2 faithfully (chemomer#202, released 1.1.17): the Hill
+termination rule (an exhausted formula sorts last), heavy-atom
+counts, the elements in canonical-rank order, and the connection
+tables between them order the near-identical nucleotides by their
+skeletons. The ledger is empty again; the corpus gates nothing
+but derivable truth.
