@@ -38,6 +38,14 @@ The arguments (per script; see its header comment):
 | `build-breadth17.rb` | fused polycycles (43) | the **recording-time elkrb base**: the wedge reader reads over `Layout.layout(molecule).atoms` instead of the string-order synthesis positions (the variant lives only here — the gem's laid convention stays byte-stable) |
 | `build-breadth18.rb` | multi-component /s rows (4) | recorded after the engine's multi-component /s collapse; retired from the triage ledger once the three assembly legs landed |
 
+The CID 150000/7 windows ride the generalized importer directly (no
+per-tranche builder): breadth19 (829) through the crossed-bond writer
+(asciichem-ruby#252), breadth20 (13) through the pooled ligand-order
+offsets (asciichem-ruby#254), and breadth21 (3) through the stereo
+repair's bunched-arc rescue and zero-step skip (asciichem-ruby#257,
+engine 1.1.18's crossed-non-stereogenic fix) — the window closes at
+845 recorded, 0 triaged.
+
 The generalized importer (`../import-pubchem-breadth-sdf.rb`) carries
 the pooling and the elkrb second chance directly since inchi-tests#107;
 these builders remain the per-tranche provenance of what was recorded
